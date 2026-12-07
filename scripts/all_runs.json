@@ -32321,6 +32321,19 @@
     "total_elevation_gain": 7.0
   },
   {
+    "id": "21192001288",
+    "type": "Run",
+    "start_date": "2026-12-01T14:09:42Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 7960.0,
+    "moving_time": 2612,
+    "elapsed_time": 2620,
+    "total_elevation_gain": 34.0
+  },
+  {
     "id": "21190122231",
     "type": "Run",
     "start_date": "2026-12-01T15:12:33Z",
@@ -32331,6 +32344,565 @@
     "distance": 950.0,
     "moving_time": 371,
     "elapsed_time": 380,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21197127317",
+    "type": "Run",
+    "start_date": "2026-12-02T01:57:33Z",
+    "athlete": {
+      "firstname": "Rachit",
+      "lastname": "Mittal"
+    },
+    "distance": 5010.0,
+    "moving_time": 2013,
+    "elapsed_time": 2060,
+    "total_elevation_gain": 27.0
+  },
+  {
+    "id": "21197112965",
+    "type": "Run",
+    "start_date": "2026-12-02T02:04:40Z",
+    "athlete": {
+      "firstname": "Diksin",
+      "lastname": "Gulati"
+    },
+    "distance": 4010.0,
+    "moving_time": 1484,
+    "elapsed_time": 1487,
+    "total_elevation_gain": 28.0
+  },
+  {
+    "id": "21197148344",
+    "type": "Run",
+    "start_date": "2026-12-02T02:25:24Z",
+    "athlete": {
+      "firstname": "Jeevanesh",
+      "lastname": "Sawhney"
+    },
+    "distance": 2090.0,
+    "moving_time": 631,
+    "elapsed_time": 631,
+    "total_elevation_gain": 7.0
+  },
+  {
+    "id": "21197693608",
+    "type": "Run",
+    "start_date": "2026-12-02T03:01:20Z",
+    "athlete": {
+      "firstname": "Rishendra",
+      "lastname": "Chauhan"
+    },
+    "distance": 4250.0,
+    "moving_time": 1810,
+    "elapsed_time": 1810,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21197360986",
+    "type": "Run",
+    "start_date": "2026-12-02T03:02:32Z",
+    "athlete": {
+      "firstname": "Shubham",
+      "lastname": "Bhardwaj"
+    },
+    "distance": 2080.0,
+    "moving_time": 915,
+    "elapsed_time": 925,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21200671983",
+    "type": "Run",
+    "start_date": "2026-12-02T11:09:43Z",
+    "athlete": {
+      "firstname": "avaneesh",
+      "lastname": "d"
+    },
+    "distance": 4520.0,
+    "moving_time": 1930,
+    "elapsed_time": 2010,
+    "total_elevation_gain": 15.0
+  },
+  {
+    "id": "21200853763",
+    "type": "Run",
+    "start_date": "2026-12-02T11:12:25Z",
+    "athlete": {
+      "firstname": "Sidharth",
+      "lastname": "Nair"
+    },
+    "distance": 10010.0,
+    "moving_time": 2722,
+    "elapsed_time": 2722,
+    "total_elevation_gain": 385.0
+  },
+  {
+    "id": "21201297003",
+    "type": "Run",
+    "start_date": "2026-12-02T11:12:33Z",
+    "athlete": {
+      "firstname": "Sujal",
+      "lastname": "Pruthi"
+    },
+    "distance": 10000.0,
+    "moving_time": 4590,
+    "elapsed_time": 4590,
+    "total_elevation_gain": 433.0
+  },
+  {
+    "id": "21202820354",
+    "type": "Run",
+    "start_date": "2026-12-02T14:25:53Z",
+    "athlete": {
+      "firstname": "Vaibhav",
+      "lastname": "Duggal"
+    },
+    "distance": 4030.0,
+    "moving_time": 1823,
+    "elapsed_time": 1823,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21222315299",
+    "type": "Run",
+    "start_date": "2026-12-02T15:16:21Z",
+    "athlete": {
+      "firstname": "Ashok",
+      "lastname": "Kumar"
+    },
+    "distance": 7030.0,
+    "moving_time": 2659,
+    "elapsed_time": 3165,
+    "total_elevation_gain": 15.0
+  },
+  {
+    "id": "21210371595",
+    "type": "Run",
+    "start_date": "2026-12-03T01:56:37Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 8040.0,
+    "moving_time": 2802,
+    "elapsed_time": 2808,
+    "total_elevation_gain": 25.0
+  },
+  {
+    "id": "21211310865",
+    "type": "Run",
+    "start_date": "2026-12-03T05:29:23Z",
+    "athlete": {
+      "firstname": "Rishendra",
+      "lastname": "Chauhan"
+    },
+    "distance": 4010.0,
+    "moving_time": 1741,
+    "elapsed_time": 1741,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21213859052",
+    "type": "Run",
+    "start_date": "2026-12-03T12:45:08Z",
+    "athlete": {
+      "firstname": "Vaibhav",
+      "lastname": "Duggal"
+    },
+    "distance": 860.0,
+    "moving_time": 602,
+    "elapsed_time": 602,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21214661357",
+    "type": "Run",
+    "start_date": "2026-12-03T13:57:56Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 2070.0,
+    "moving_time": 756,
+    "elapsed_time": 759,
+    "total_elevation_gain": 7.0
+  },
+  {
+    "id": "21214968104",
+    "type": "Run",
+    "start_date": "2026-12-03T14:11:46Z",
+    "athlete": {
+      "firstname": "Dhyanam",
+      "lastname": "Jethva"
+    },
+    "distance": 3390.0,
+    "moving_time": 1463,
+    "elapsed_time": 1472,
+    "total_elevation_gain": 16.0
+  },
+  {
+    "id": "21214995153",
+    "type": "Run",
+    "start_date": "2026-12-03T14:14:25Z",
+    "athlete": {
+      "firstname": "Harshita",
+      "lastname": "Singh"
+    },
+    "distance": 5020.0,
+    "moving_time": 1904,
+    "elapsed_time": 1927,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21238871410",
+    "type": "Run",
+    "start_date": "2026-12-03T14:46:40Z",
+    "athlete": {
+      "firstname": "Swamini",
+      "lastname": "G"
+    },
+    "distance": 3010.0,
+    "moving_time": 987,
+    "elapsed_time": 1828,
+    "total_elevation_gain": 5.0
+  },
+  {
+    "id": "21222663615",
+    "type": "Run",
+    "start_date": "2026-12-04T06:33:47Z",
+    "athlete": {
+      "firstname": "Diksin",
+      "lastname": "Gulati"
+    },
+    "distance": 5010.0,
+    "moving_time": 1855,
+    "elapsed_time": 1855,
+    "total_elevation_gain": 35.0
+  },
+  {
+    "id": "21222976089",
+    "type": "Run",
+    "start_date": "2026-12-04T07:47:37Z",
+    "athlete": {
+      "firstname": "ANUBHAV",
+      "lastname": "SINGHAL"
+    },
+    "distance": 1670.0,
+    "moving_time": 687,
+    "elapsed_time": 687,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21224253265",
+    "type": "Run",
+    "start_date": "2026-12-04T10:28:27Z",
+    "athlete": {
+      "firstname": "Ananya",
+      "lastname": "S"
+    },
+    "distance": 2880.0,
+    "moving_time": 1206,
+    "elapsed_time": 1289,
+    "total_elevation_gain": 7.0
+  },
+  {
+    "id": "21225536811",
+    "type": "Run",
+    "start_date": "2026-12-04T12:33:11Z",
+    "athlete": {
+      "firstname": "Sidhartha",
+      "lastname": "Thakur"
+    },
+    "distance": 1820.0,
+    "moving_time": 958,
+    "elapsed_time": 976,
+    "total_elevation_gain": 5.0
+  },
+  {
+    "id": "21226493673",
+    "type": "Run",
+    "start_date": "2026-12-04T13:14:48Z",
+    "athlete": {
+      "firstname": "A",
+      "lastname": "J"
+    },
+    "distance": 10040.0,
+    "moving_time": 4148,
+    "elapsed_time": 4172,
+    "total_elevation_gain": 33.0
+  },
+  {
+    "id": "21227110963",
+    "type": "Run",
+    "start_date": "2026-12-04T13:44:10Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 11240.0,
+    "moving_time": 3898,
+    "elapsed_time": 3906,
+    "total_elevation_gain": 49.0
+  },
+  {
+    "id": "21226973461",
+    "type": "Run",
+    "start_date": "2026-12-04T14:58:04Z",
+    "athlete": {
+      "firstname": "Prabhveer",
+      "lastname": "Singh Khurana"
+    },
+    "distance": 2120.0,
+    "moving_time": 903,
+    "elapsed_time": 910,
+    "total_elevation_gain": 7.0
+  },
+  {
+    "id": "21232067945",
+    "type": "Run",
+    "start_date": "2026-12-05T00:35:10Z",
+    "athlete": {
+      "firstname": "Niranjan",
+      "lastname": "Neelakantan"
+    },
+    "distance": 5030.0,
+    "moving_time": 2092,
+    "elapsed_time": 2105,
+    "total_elevation_gain": 40.0
+  },
+  {
+    "id": "21233024429",
+    "type": "Run",
+    "start_date": "2026-12-05T02:26:37Z",
+    "athlete": {
+      "firstname": "Utsav",
+      "lastname": "Wadhwa"
+    },
+    "distance": 1430.0,
+    "moving_time": 693,
+    "elapsed_time": 693,
+    "total_elevation_gain": 2.0
+  },
+  {
+    "id": "21232798587",
+    "type": "Run",
+    "start_date": "2026-12-05T02:43:11Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 7870.0,
+    "moving_time": 2697,
+    "elapsed_time": 2715,
+    "total_elevation_gain": 26.0
+  },
+  {
+    "id": "21232840608",
+    "type": "Run",
+    "start_date": "2026-12-05T03:27:01Z",
+    "athlete": {
+      "firstname": "Jeevanesh",
+      "lastname": "Sawhney"
+    },
+    "distance": 3010.0,
+    "moving_time": 893,
+    "elapsed_time": 893,
+    "total_elevation_gain": 7.0
+  },
+  {
+    "id": "21232936665",
+    "type": "Run",
+    "start_date": "2026-12-05T03:30:42Z",
+    "athlete": {
+      "firstname": "Diksin",
+      "lastname": "Gulati"
+    },
+    "distance": 6000.0,
+    "moving_time": 2293,
+    "elapsed_time": 2302,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21233497862",
+    "type": "Run",
+    "start_date": "2026-12-05T06:37:39Z",
+    "athlete": {
+      "firstname": "Parv",
+      "lastname": "Vijayvargiya"
+    },
+    "distance": 1300.0,
+    "moving_time": 1179,
+    "elapsed_time": 1179,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21234099591",
+    "type": "Run",
+    "start_date": "2026-12-05T08:42:27Z",
+    "athlete": {
+      "firstname": "A",
+      "lastname": "J"
+    },
+    "distance": 960.0,
+    "moving_time": 308,
+    "elapsed_time": 308,
+    "total_elevation_gain": 4.0
+  },
+  {
+    "id": "21234271669",
+    "type": "Run",
+    "start_date": "2026-12-05T09:04:37Z",
+    "athlete": {
+      "firstname": "Sourabh",
+      "lastname": "M"
+    },
+    "distance": 180.0,
+    "moving_time": 63,
+    "elapsed_time": 65,
+    "total_elevation_gain": 1.0
+  },
+  {
+    "id": "21235123093",
+    "type": "Run",
+    "start_date": "2026-12-05T09:40:59Z",
+    "athlete": {
+      "firstname": "Sourabh",
+      "lastname": "M"
+    },
+    "distance": 2430.0,
+    "moving_time": 1208,
+    "elapsed_time": 1526,
+    "total_elevation_gain": 12.0
+  },
+  {
+    "id": "21238871459",
+    "type": "Run",
+    "start_date": "2026-12-05T13:58:43Z",
+    "athlete": {
+      "firstname": "Swamini",
+      "lastname": "G"
+    },
+    "distance": 8790.0,
+    "moving_time": 3378,
+    "elapsed_time": 3787,
+    "total_elevation_gain": 9.0
+  },
+  {
+    "id": "21238972855",
+    "type": "Run",
+    "start_date": "2026-12-05T14:45:39Z",
+    "athlete": {
+      "firstname": "Sourabh",
+      "lastname": "M"
+    },
+    "distance": 2170.0,
+    "moving_time": 1112,
+    "elapsed_time": 1243,
+    "total_elevation_gain": 13.0
+  },
+  {
+    "id": "21245058475",
+    "type": "Run",
+    "start_date": "2026-12-06T00:05:19Z",
+    "athlete": {
+      "firstname": "Ashok",
+      "lastname": "Kumar"
+    },
+    "distance": 27160.0,
+    "moving_time": 11255,
+    "elapsed_time": 12729,
+    "total_elevation_gain": 88.0
+  },
+  {
+    "id": "21244837554",
+    "type": "Run",
+    "start_date": "2026-12-06T00:41:33Z",
+    "athlete": {
+      "firstname": "Swamini",
+      "lastname": "G"
+    },
+    "distance": 20040.0,
+    "moving_time": 8635,
+    "elapsed_time": 8998,
+    "total_elevation_gain": 25.0
+  },
+  {
+    "id": "21244965289",
+    "type": "Run",
+    "start_date": "2026-12-06T03:22:26Z",
+    "athlete": {
+      "firstname": "Sidhartha",
+      "lastname": "Thakur"
+    },
+    "distance": 3020.0,
+    "moving_time": 1381,
+    "elapsed_time": 1524,
+    "total_elevation_gain": 54.0
+  },
+  {
+    "id": "21245428859",
+    "type": "Run",
+    "start_date": "2026-12-06T05:57:33Z",
+    "athlete": {
+      "firstname": "Parv",
+      "lastname": "Vijayvargiya"
+    },
+    "distance": 2000.0,
+    "moving_time": 1378,
+    "elapsed_time": 1378,
+    "total_elevation_gain": 0.0
+  },
+  {
+    "id": "21246935150",
+    "type": "Run",
+    "start_date": "2026-12-06T09:27:05Z",
+    "athlete": {
+      "firstname": "Sourabh",
+      "lastname": "M"
+    },
+    "distance": 3250.0,
+    "moving_time": 1770,
+    "elapsed_time": 1874,
+    "total_elevation_gain": 17.0
+  },
+  {
+    "id": "21249710212",
+    "type": "Run",
+    "start_date": "2026-12-06T12:32:27Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 5220.0,
+    "moving_time": 1484,
+    "elapsed_time": 1484,
+    "total_elevation_gain": 14.0
+  },
+  {
+    "id": "21249806689",
+    "type": "Run",
+    "start_date": "2026-12-06T12:40:56Z",
+    "athlete": {
+      "firstname": "Ananya",
+      "lastname": "S"
+    },
+    "distance": 3110.0,
+    "moving_time": 1310,
+    "elapsed_time": 1419,
+    "total_elevation_gain": 11.0
+  },
+  {
+    "id": "21249729527",
+    "type": "Run",
+    "start_date": "2026-12-06T12:57:55Z",
+    "athlete": {
+      "firstname": "varoon",
+      "lastname": "girish"
+    },
+    "distance": 110.0,
+    "moving_time": 52,
+    "elapsed_time": 52,
     "total_elevation_gain": 0.0
   }
 ]
